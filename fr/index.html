@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noah Robyr · politique, données &amp; vin</title>
+<meta name="description" content="Noah Robyr : projets interactifs sur les liens d’intérêts au Conseil national, les interventions policières mortelles et le vote en France, les prix des vins du Valais, et Sous-la-Chapelle, mon Pinot Noir 2023 de Corin (Valais).">
+<meta name="author" content="Noah Robyr">
+<meta property="og:title" content="Noah Robyr · politique, données &amp; vin">
+<meta property="og:description" content="Projets interactifs sur les connexions politiques, le comportement électoral et le vin du Valais.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://noahrobyr.ch/fr/">
+<meta property="og:locale" content="fr_CH">
+<meta name="color-scheme" content="light">
+<link rel="alternate" hreflang="en" href="https://noahrobyr.ch/">
+<link rel="alternate" hreflang="de" href="https://noahrobyr.ch/de/">
+<link rel="alternate" hreflang="fr" href="https://noahrobyr.ch/fr/">
+<link rel="alternate" hreflang="x-default" href="https://noahrobyr.ch/">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <div class="top">
+      <p class="label">Recherche politique · Projets interactifs</p>
+      <ul class="lang" aria-label="Language"><li><a href="../" hreflang="en" lang="en">en</a></li><li><a href="../de/" hreflang="de" lang="de">de</a></li><li><a href="../fr/" aria-current="page" hreflang="fr" lang="fr">fr</a></li></ul>
+    </div>
+    <h1>politique,<br>données &amp; vin.</h1>
+    <p class="byline">Noah Robyr</p>
+    <p class="about">Étudiant en master de science politique à l’Université de Zurich. Je m’intéresse au comportement électoral, à la violence politique et aux données derrière le pouvoir politique, et je travaille surtout avec l’inférence causale et les données de panel en R. Loin des données, je fais un Pinot Noir à Corin, en Valais.</p>
+    <ul class="contact">
+      <li><a href="https://github.com/nor120oi">github</a></li>
+      <!-- <li><a href="mailto:you@example.com">email</a></li> -->
+      <!-- <li><a href="./cv.pdf">cv</a></li> -->
+    </ul>
+  </header>
+
+  <nav aria-label="Projets">
+    <a href="#interests">liens d’intérêts</a>
+    <span aria-hidden="true">~</span>
+    <a href="#lpa">interventions policières mortelles</a>
+    <span aria-hidden="true">~</span>
+    <a class="wine-link" href="#wine">vin du Valais</a>
+  </nav>
+
+  <section id="interests">
+    <h2>§ 01 · Connexions politiques</h2>
+    <h3>Les liens d’intérêts au Conseil national</h3>
+    <p>Qui siège dans quels conseils&#8239;? Une carte interactive des mandats et appartenances déclarés par les membres du Conseil national, à partir des données détaillées compilées par <a href="https://lobbywatch.ch/fr">Lobbywatch</a>.</p>
+    <ol class="toc">
+      <li><a href="../CN_lobbyWatch.html"><span class="t">La carte</span><span class="dots" aria-hidden="true"></span><span class="d">données Lobbywatch</span></a></li>
+    </ol>
+    <p class="note">Un lien d’intérêts ne suffit pas à établir une influence sur les décisions politiques.</p>
+  </section>
+
+  <section id="lpa">
+    <h2>§ 02 · Comportement électoral</h2>
+    <h3>Interventions policières mortelles et vote en France</h3>
+    <p>Une mort aux mains de la police change-t-elle le vote d’une commune&#8239;? À partir de toutes les interventions policières mortelles recensées en France entre 1981 et 2022, je compare 841 communes urbaines avant et après un tel événement, avec un design à effets fixes bidirectionnels.</p>
+    <p class="finding">La participation augmente d’environ 0,7 point à l’élection présidentielle ou législative suivante, et le vote cumulé de gauche d’environ 1,4 point. Les effets de débordement sur les communes voisines n’apparaissent qu’autour de Paris.</p>
+    <ul class="tags" aria-label="Méthodes">
+      <li>staggered DiD</li><li>TWFE</li><li>event data</li><li>R</li>
+    </ul>
+    <ol class="toc">
+      <li><a href="../lpa_window.html"><span class="t">La fenêtre de 365 jours</span><span class="dots" aria-hidden="true"></span><span class="d">définition du traitement</span></a></li>
+      <li><a href="../lpa_ripple.html"><span class="t">Où l’onde s’arrête</span><span class="dots" aria-hidden="true"></span><span class="d">débordements autour de Paris</span></a></li>
+    </ol>
+    <p class="note">Travail de bachelor, Université de Zurich, sous la direction du Prof. Lucas Leemann. Les effets reposent sur des événements rares&#8239;: 163 couples commune-élection traités.</p>
+  </section>
+
+  <section id="wine">
+    <h2>§ 03 · Vin</h2>
+    <h3>Vins du Valais&#8239;: des données et une bouteille</h3>
+    <p>Des prix relevés sur les sites des producteurs valaisans, cartographiés par commune et comparés par cépage. Et une bouteille de ma propre production&#8239;: un Pinot Noir de vieilles vignes à Corin.</p>
+    <ol class="toc">
+      <li><a href="../atlas.html"><span class="t">La carte des vins</span><span class="dots" aria-hidden="true"></span><span class="d">prix par producteur</span></a></li>
+    </ol>
+    <a class="wine" href="https://vin.noahrobyr.ch/" aria-label="Sous-la-Chapelle, mon Pinot Noir 2023&#8239;: découvrir et commander">
+      <div class="art"><img src="../assets/sous-la-chapelle.webp" alt="" width="520" height="571"></div>
+      <div class="txt">
+        <p class="label">Mon vin · Corin, Valais</p>
+        <p class="name">Sous-la-Chapelle</p>
+        <p class="sub">Pinot Noir 2023 · AOC Valais</p>
+        <p class="pitch">De vieilles vignes sous la chapelle de Corin, une parcelle qui pourrait bientôt disparaître. Raisins entiers, longue macération à froid, trente-six mois en fût.</p>
+        <ul class="facts"><li>130 magnums</li><li>150 cl</li><li>CHF 80</li></ul>
+        <span class="cta">Découvrir &amp; commander <span aria-hidden="true">→</span></span>
+      </div>
+    </a>
+  </section>
+
+  <footer>
+    <span>Politique · Données · Visualisation · <a href="https://vin.noahrobyr.ch/">Vin</a></span>
+    <span>© 2026 Noah Robyr</span>
+  </footer>
+
+</div>
+</body>
+</html>

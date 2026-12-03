@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noah Robyr · Politik, Daten &amp; Wein</title>
+<meta name="description" content="Noah Robyr: interaktive Projekte zu Interessenbindungen im Nationalrat, tödlichen Polizeieinsätzen und Wahlverhalten in Frankreich, Walliser Weinpreisen sowie Sous-la-Chapelle, mein Pinot Noir 2023 aus Corin (Wallis).">
+<meta name="author" content="Noah Robyr">
+<meta property="og:title" content="Noah Robyr · Politik, Daten &amp; Wein">
+<meta property="og:description" content="Interaktive Projekte zu politischen Verflechtungen, Wahlverhalten und Walliser Wein.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://noahrobyr.ch/de/">
+<meta property="og:locale" content="de_CH">
+<meta name="color-scheme" content="light">
+<link rel="alternate" hreflang="en" href="https://noahrobyr.ch/">
+<link rel="alternate" hreflang="de" href="https://noahrobyr.ch/de/">
+<link rel="alternate" hreflang="fr" href="https://noahrobyr.ch/fr/">
+<link rel="alternate" hreflang="x-default" href="https://noahrobyr.ch/">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <div class="top">
+      <p class="label">Politikwissenschaftliche Forschung · Interaktive Projekte</p>
+      <ul class="lang" aria-label="Language"><li><a href="../" hreflang="en" lang="en">en</a></li><li><a href="../de/" aria-current="page" hreflang="de" lang="de">de</a></li><li><a href="../fr/" hreflang="fr" lang="fr">fr</a></li></ul>
+    </div>
+    <h1>Politik, Daten<br>&amp; Wein.</h1>
+    <p class="byline">Noah Robyr</p>
+    <p class="about">Masterstudent in Politikwissenschaft an der Universität Zürich. Mich interessieren Wahlverhalten, politische Gewalt und die Daten hinter politischer Macht; methodisch arbeite ich vor allem mit kausaler Inferenz und Paneldaten in R. Abseits der Daten mache ich einen eigenen Pinot Noir in Corin im Wallis.</p>
+    <ul class="contact">
+      <li><a href="https://github.com/nor120oi">github</a></li>
+      <!-- <li><a href="mailto:you@example.com">email</a></li> -->
+      <!-- <li><a href="./cv.pdf">cv</a></li> -->
+    </ul>
+  </header>
+
+  <nav aria-label="Projekte">
+    <a href="#interests">Interessenbindungen</a>
+    <span aria-hidden="true">~</span>
+    <a href="#lpa">tödliche Polizeieinsätze</a>
+    <span aria-hidden="true">~</span>
+    <a class="wine-link" href="#wine">Walliser Wein</a>
+  </nav>
+
+  <section id="interests">
+    <h2>§ 01 · Politische Verflechtungen</h2>
+    <h3>Interessenbindungen im Nationalrat</h3>
+    <p>Wer sitzt in welchen Gremien? Eine interaktive Karte der Mandate und Mitgliedschaften, die die Mitglieder des Nationalrats offengelegt haben, auf Basis der detaillierten Daten von <a href="https://lobbywatch.ch/de">Lobbywatch</a>.</p>
+    <ol class="toc">
+      <li><a href="../CN_lobbyWatch.html"><span class="t">Die Karte</span><span class="dots" aria-hidden="true"></span><span class="d">Lobbywatch-Daten</span></a></li>
+    </ol>
+    <p class="note">Eine Interessenbindung allein belegt keinen Einfluss auf politische Entscheide.</p>
+  </section>
+
+  <section id="lpa">
+    <h2>§ 02 · Wahlverhalten</h2>
+    <h3>Tödliche Polizeieinsätze und Wahlverhalten in Frankreich</h3>
+    <p>Verändert ein Todesfall durch die Polizei, wie eine Gemeinde wählt? Anhand aller in Frankreich zwischen 1981 und 2022 erfassten tödlichen Polizeieinsätze vergleiche ich 841 städtische Gemeinden vor und nach einem solchen Ereignis, mit einem Two-Way-Fixed-Effects-Design.</p>
+    <p class="finding">Die Wahlbeteiligung steigt bei der folgenden Präsidentschafts- oder Parlamentswahl um etwa 0,7 Prozentpunkte, der Stimmenanteil der vereinigten Linken um etwa 1,4 Punkte. Spillover-Effekte auf Nachbargemeinden zeigen sich nur im Raum Paris.</p>
+    <ul class="tags" aria-label="Methoden">
+      <li>staggered DiD</li><li>TWFE</li><li>event data</li><li>R</li>
+    </ul>
+    <ol class="toc">
+      <li><a href="../lpa_window.html"><span class="t">Das 365-Tage-Fenster</span><span class="dots" aria-hidden="true"></span><span class="d">wie die Behandlung definiert ist</span></a></li>
+      <li><a href="../lpa_ripple.html"><span class="t">Wo die Welle endet</span><span class="dots" aria-hidden="true"></span><span class="d">Spillovers um Paris</span></a></li>
+    </ol>
+    <p class="note">BA-Arbeit, Universität Zürich, betreut von Prof. Lucas Leemann. Die Effekte beruhen auf seltenen Ereignissen: 163 behandelte Gemeinde-Wahlen.</p>
+  </section>
+
+  <section id="wine">
+    <h2>§ 03 · Wein</h2>
+    <h3>Walliser Wein: Daten und eine Flasche</h3>
+    <p>Preise, direkt auf den Websites Walliser Produzenten erhoben, nach Gemeinde kartiert und nach Rebsorte verglichen. Dazu eine Flasche aus eigener Produktion: ein Pinot Noir von alten Reben in Corin.</p>
+    <ol class="toc">
+      <li><a href="../atlas.html"><span class="t">Die Weinkarte</span><span class="dots" aria-hidden="true"></span><span class="d">Preise nach Produzent</span></a></li>
+    </ol>
+    <a class="wine" href="https://vin.noahrobyr.ch/" aria-label="Sous-la-Chapelle, mein Pinot Noir 2023: entdecken und bestellen">
+      <div class="art"><img src="../assets/sous-la-chapelle.webp" alt="" width="520" height="571"></div>
+      <div class="txt">
+        <p class="label">Mein Wein · Corin, Wallis</p>
+        <p class="name">Sous-la-Chapelle</p>
+        <p class="sub">Pinot Noir 2023 · AOC Valais</p>
+        <p class="pitch">Alte Reben unterhalb der Kapelle von Corin, ein Rebberg, der bald verschwinden könnte. Ganze Trauben, lange Kaltmazeration, sechsunddreissig Monate im Fass.</p>
+        <ul class="facts"><li>130 Magnums</li><li>150 cl</li><li>CHF 80</li></ul>
+        <span class="cta">Entdecken &amp; bestellen <span aria-hidden="true">→</span></span>
+      </div>
+    </a>
+  </section>
+
+  <footer>
+    <span>Politik · Daten · Visualisierung · <a href="https://vin.noahrobyr.ch/">Wein</a></span>
+    <span>© 2026 Noah Robyr</span>
+  </footer>
+
+</div>
+</body>
+</html>
